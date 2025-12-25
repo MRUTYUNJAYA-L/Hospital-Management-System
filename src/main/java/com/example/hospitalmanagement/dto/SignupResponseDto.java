@@ -1,0 +1,17 @@
+package com.example.hospitalmanagement.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class SignupResponseDto {
+    private Long id;
+    private String username;
+
+//    public String getPassword() {
+//        return getPassword();
+//    }
+}
